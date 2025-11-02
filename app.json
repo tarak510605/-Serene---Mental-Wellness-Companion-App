@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Serene",
+    "slug": "serene-wellness-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "sdkVersion": "54.0.0",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#FAF7F2"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.serene.wellness"
+    },
+    "android": {
+      "package": "com.serene.wellness"
+    }
+  }
+}
